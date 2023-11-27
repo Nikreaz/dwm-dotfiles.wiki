@@ -6,7 +6,7 @@ Welcome to the dwm-dotfiles wiki!
 
 Q&A:
 
-<h4> How do i contribute?</h4> <p>I haven't set the xwallpaper to be started automatically yet. If you want to help, feel free to. Any help appreciated.</p>
+<p> Can i contribute? -- I haven't set the xwallpaper to be started automatically yet. If you want to help, feel free to. Any help appreciated.</p>
 
 <p>Win + Return does nothing! </p>
 <p>This is the problem with your graphics card, my config uses Kitty terminal which requires OpenGL 3.3 to run. If you're using an old laptop (for example, Thinkpad) you can use Alacritty instead.
